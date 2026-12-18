@@ -1,0 +1,31 @@
+---
+title: "Calendar for 500: Spring 2027"
+date-modified: last-modified
+---
+
+This Calendar serves as the final word on all deadlines, deliverables and class sessions. 
+
+## Classroom
+
+All in-person classes will be held on Thursdays from **9:00 - 11:15 AM** in room WG-86 on the ground floor of the Wood building. For directions and parking information, [visit this link](https://case.edu/medicine/cbhi/about-us/directions-and-parking/cwru-school-medicine-health-sciences-campus).
+
+## Schedule of In-Person Classes
+
+Note that 500 begins on 2027-01-21. Dr. Love will be away the week of January 11-15.
+
+Class | Date | Description
+:-----: | :--------: | :---------------------------
+Class 01 | 2027-01-21 | Introduction
+online | Jan 22 - Mar 17 | details to be announced (see below)
+Class 02 | 2027-03-18 | Propensity walk-through I
+Class 03 | 2027-03-25 | Project Proposal presentations
+Class 04 | 2027-04-01 | Propensity walk-through II
+Class 05 | 2027-04-08 | Sensitivity Analysis
+Class 06 | 2027-04-15 | Instrumental Variables
+Class 07 | 2027-04-22 | First set of Project presentations
+Class 08 | 2027-04-29 | Second set of Project presentations
+
+## Online Work
+
+At our first session on 2027-01-21, Dr. Love will provide you with access to the online educational materials you will be watching and working through between our first and second in-class meetings. Further details to come.
+

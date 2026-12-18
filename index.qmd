@@ -1,0 +1,19 @@
+---
+title: "500 Main Page for Spring 2027"
+date: last-modified
+---
+
+Welcome! PQHS 500 (also called CRSP 500) is taught by Professor Thomas Love in the Department of Population and Quantitative Health Sciences at Case Western Reserve University. 
+
+Class begins on **Thursday 2027-01-21** at 9 AM in room WG-86 on the ground floor of the Wood building at the CWRU School of Medicine.
+
+If you have any questions before class begins, contact Dr. Love at **Thomas dot Love at case dot edu**. Once the class starts, visit the [Contact Us](contact.qmd) page to learn more about how to get help from us.
+
+## Everything will appear here.
+
+Everything that Professor Love will provide to help you with the course will be linked through this website. Things will go live as they become available. At the moment, you'll find...
+
+- The [Course Calendar](calendar.qmd), which will (by the time of the first class on 2027-01-21) include links to class materials, assignments and other information, and which will serve as the final word on all deadlines for the course.
+
+
+
